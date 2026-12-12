@@ -1,0 +1,40 @@
+.App .movie-row {
+  margin: 0 0 2rem;
+  padding: 0 4vw;
+}
+
+.App .movie-row-title {
+  color: #e5e5e5;
+  font-size: clamp(1.1rem, 2vw, 1.45rem);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.App .movie-row-track {
+  display: flex;
+  gap: 0.65rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.35rem 0 1rem;
+  scrollbar-width: thin;
+  scrollbar-color: #555 transparent;
+}
+
+.App .movie-row-track::-webkit-scrollbar {
+  height: 0.45rem;
+}
+
+.App .movie-row-track::-webkit-scrollbar-thumb {
+  background-color: #555;
+  border-radius: 999px;
+}
+
+.App .movie-row-track:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.App .movie-row-message {
+  color: #b3b3b3;
+  font-size: 0.9rem;
+}

@@ -1,7 +1,7 @@
 import FacebookIcon from '@mui/icons-material/Facebook';
 import InstagramIcon from '@mui/icons-material/Instagram';
 import YouTubeIcon from '@mui/icons-material/YouTube';
-import { Box, Link, Typography } from '@mui/material';
+import { Box, Link } from '@mui/material';
 import './Footer.css';
 
 const footerLinks = [

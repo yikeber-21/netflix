@@ -1,0 +1,48 @@
+.App .movie-card {
+  color: #fff;
+  flex: 0 0 clamp(12rem, 22vw, 18rem);
+  overflow: hidden;
+  position: relative;
+  transition: transform 180ms ease;
+}
+
+.App .movie-card:hover {
+  transform: scale(1.04);
+  z-index: 1;
+}
+
+.App .movie-card-image {
+  aspect-ratio: 16 / 9;
+  background-color: #292929;
+  border-radius: 0.2rem;
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+.App .movie-card-title {
+  color: #d7d7d7;
+  font-size: 0.8rem;
+  margin-top: 0.4rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.App .movie-card-large {
+  flex-basis: clamp(8.5rem, 13vw, 11rem);
+}
+
+.App .movie-card-large .movie-card-image {
+  aspect-ratio: 2 / 3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .App .movie-card {
+    transition: none;
+  }
+
+  .App .movie-card:hover {
+    transform: none;
+  }
+}
