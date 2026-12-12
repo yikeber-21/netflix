@@ -1,0 +1,151 @@
+.App .netflix-header {
+  align-items: center;
+  background: linear-gradient(180deg, #080808 0%, rgba(8, 8, 8, 0.88) 65%, transparent 100%);
+  color: #fff;
+  display: flex;
+  gap: 2.25rem;
+  min-height: 4.5rem;
+  padding: 0 4vw;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+}
+
+.App .netflix-logo {
+  color: #e50914;
+  flex: 0 0 auto;
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+.App .header-navigation,
+.App .header-actions {
+  align-items: center;
+  display: flex;
+}
+
+.App .header-navigation {
+  flex: 1;
+  gap: clamp(0.75rem, 1.5vw, 1.5rem);
+}
+
+.App .header-navigation a,
+.App .kids-button {
+  color: #e5e5e5;
+  font-size: 0.875rem;
+  min-width: 0;
+  padding: 0;
+  text-transform: none;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.App .header-navigation a:hover,
+.App .header-navigation a.active,
+.App .kids-button:hover {
+  color: #fff;
+}
+
+.App .header-navigation a.active {
+  font-weight: 700;
+}
+
+.App .header-actions {
+  flex: 0 0 auto;
+  gap: 1.1rem;
+}
+
+.App .header-icon-button,
+.App .kids-button,
+.App .profile-button {
+  background: transparent;
+  border: 0;
+  color: #fff;
+  cursor: pointer;
+  padding: 0;
+}
+
+.App .header-icon-button,
+.App .profile-button {
+  align-items: center;
+  display: inline-flex;
+  justify-content: center;
+  min-height: 2.5rem;
+  min-width: 2.5rem;
+}
+
+.App .header-icon-button:hover,
+.App .profile-button:hover {
+  opacity: 0.8;
+}
+
+.App .header-icon-button:focus-visible,
+.App .kids-button:focus-visible,
+.App .profile-button:focus-visible,
+.App .netflix-logo:focus-visible,
+.App .header-navigation a:focus-visible {
+  border-radius: 0.2rem;
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+.App .header-icon-button svg {
+  height: 1.35rem;
+  width: 1.35rem;
+}
+
+.App .profile-button {
+  align-items: center;
+  display: flex;
+  gap: 0.55rem;
+}
+
+.App .profile-button .profile-avatar {
+  color: #e50914;
+  font-size: 2rem;
+}
+
+.App .profile-button .profile-chevron {
+  font-size: 1.5rem;
+}
+
+@media (max-width: 700px) {
+  .App .netflix-header {
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+    min-height: auto;
+    padding: 0.8rem 4vw 0.65rem;
+  }
+
+  .App .header-actions {
+    gap: 0.5rem;
+    margin-left: auto;
+  }
+
+  .App .header-navigation {
+    flex: 1 1 100%;
+    gap: 1.25rem;
+    order: 1;
+    overflow-x: auto;
+    padding: 0.55rem 0 0.25rem;
+    white-space: nowrap;
+  }
+
+  .App .header-navigation a,
+  .App .kids-button {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .App .kids-button {
+    display: none;
+  }
+
+  .App .header-actions {
+    gap: 0.25rem;
+  }
+}

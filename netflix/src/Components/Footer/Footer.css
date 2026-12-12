@@ -1,0 +1,76 @@
+.App .netflix-footer {
+  background-color: #141414;
+  color: #b3b3b3;
+  margin-top: auto;
+  padding: 3rem 4vw 2rem;
+  width: 100%;
+}
+
+.App .footer-content {
+  margin: 0 auto;
+  max-width: 70rem;
+}
+
+.App .footer-social-links {
+  align-items: center;
+  display: flex;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.App .footer-social-link {
+  align-items: center;
+  color: #b3b3b3;
+  display: inline-flex;
+  transition: color 150ms ease;
+}
+
+.App .footer-social-link:hover,
+.App .footer-link:hover {
+  color: #fff;
+}
+
+.App .footer-social-link svg {
+  font-size: 1.6rem;
+}
+
+.App .footer-link-grid {
+  display: grid;
+  gap: 1rem 1.5rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.App .footer-link {
+  color: #b3b3b3;
+  font-size: 0.8rem;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.App .footer-social-link:focus-visible,
+.App .footer-link:focus-visible {
+  border-radius: 0.15rem;
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.App .footer-copyright {
+  color: #808080;
+  font-size: 0.75rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 700px) {
+  .App .netflix-footer {
+    padding-bottom: 1.5rem;
+    padding-top: 2rem;
+  }
+
+  .App .footer-link-grid {
+    gap: 0.85rem 1rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
