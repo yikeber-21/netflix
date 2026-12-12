@@ -1,9 +1,11 @@
 import React from 'react'
+import Banner from '../../Components/Banner/Banner';
 
 function Home() {
   return (
-    <div>
-    </div>
+    <main>
+      <Banner />
+    </main>
   )
 }
 
